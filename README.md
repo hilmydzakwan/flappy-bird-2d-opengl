@@ -2,8 +2,8 @@
 
 # 🐦 Flappy Bird 2D — OpenGL & FreeGLUT
 
-Reimplementasi game **Flappy Bird** dalam grafik 2D menggunakan **C++**, **OpenGL**, dan **FreeGLUT**.
-Dibuat sebagai project mata kuliah **Komputer Grafik**.
+Reimplementation of the **Flappy Bird** game in 2D graphics using **C++**, **OpenGL**, and **FreeGLUT**.
+Built as a project for the **Computer Graphics** course.
 
 ![Language](https://img.shields.io/badge/Language-C%2B%2B-blue?style=flat-square)
 ![Graphics](https://img.shields.io/badge/Graphics-OpenGL-5586A4?style=flat-square)
@@ -27,51 +27,46 @@ https://github.com/user-attachments/assets/58e22169-5096-4c61-bbb6-e7c93da661bb
 
 </div>
 
-
-## Fitur
-
-- Physics sederhana: **gravity** & **jump** pada burung
-- Rotasi burung dinamis mengikuti arah kecepatan (efek "diving" & "flying")
-- Pipa dengan celah (gap) acak yang **mengecil seiring skor bertambah** (tingkat kesulitan naik)
-- Kecepatan pipa bertambah secara progresif → game makin menantang
-- Background music & sound effect saat mencetak skor (via Windows Multimedia API)
-- Elemen visual dekoratif (awan) yang digambar prosedural dengan `GL_TRIANGLE_FAN`
-- Sistem skor & high score real-time
-- Restart cepat dengan satu tombol
+## Features
+- Simple physics: **gravity** & **jump** for the bird
+- Dynamic bird rotation following velocity direction ("diving" & "flying" effects)
+- Pipes with random gaps that **shrink as the score increases** (rising difficulty)
+- Progressively increasing pipe speed → the game gets more challenging
+- Background music & sound effect on scoring (via Windows Multimedia API)
+- Decorative visual elements (clouds) drawn procedurally with `GL_TRIANGLE_FAN`
+- Real-time score & high score system
+- Quick restart with a single button
 
 ---
 
-## Kontrol
-
-| Tombol | Aksi |
+## Controls
+| Key | Action |
 |:---:|---|
-| `SPACE` | Mulai game / membuat burung terbang (jump) |
+| `SPACE` | Start game / make the bird fly (jump) |
 | `R` | Restart game |
 
 ---
 
 ## Tech Stack
-
-- **Bahasa:** C++
-- **Grafik:** OpenGL (Fixed-Function Pipeline / Immediate Mode)
+- **Language:** C++
+- **Graphics:** OpenGL (Fixed-Function Pipeline / Immediate Mode)
 - **Windowing & Input:** FreeGLUT
 - **Audio:** Windows Multimedia API (`winmm.lib`, `mciSendString`, `PlaySound`)
 - **Platform:** Windows
 
 ---
 
-## Struktur Project
-
+## Project Structure
 ```
 flappy-bird-2d-opengl/
 ├── .vscode/
-│   └── tasks.json          # Konfigurasi build task VS Code
+│   └── tasks.json          # VS Code build task configuration
 ├── assets/
 │   ├── musik.wav           # Background music
-│   ├── sound.wav           # Sound effect skor
-│   └── screenshots/        # Screenshot & GIF untuk README
+│   ├── sound.wav           # Score sound effect
+│   └── screenshots/        # Screenshots & GIFs for the README
 ├── src/
-│   └── main.cpp            # Source code utama game
+│   └── main.cpp            # Main game source code
 ├── .gitignore
 ├── LICENSE
 └── README.md
@@ -79,65 +74,57 @@ flappy-bird-2d-opengl/
 
 ---
 
-## Instalasi & Menjalankan
+## Installation & Running
 
-### Prasyarat
-
-- **Windows OS** (menggunakan Windows Multimedia API untuk audio)
-- Compiler C++ (disarankan **MinGW-w64** / g++)
-- **FreeGLUT** (header & library) sudah terpasang dan ter-link di compiler
-- **VS Code** (opsional, sudah ada konfigurasi `.vscode/tasks.json`)
+### Prerequisites
+- **Windows OS** (uses the Windows Multimedia API for audio)
+- C++ compiler (**MinGW-w64** / g++ recommended)
+- **FreeGLUT** (headers & library) installed and linked in your compiler
+- **VS Code** (optional, `.vscode/tasks.json` config already included)
 
 ### Build via terminal (g++ / MinGW)
-
 ```bash
 g++ src/main.cpp -o flappybird.exe -lfreeglut -lopengl32 -lglu32 -lwinmm
 ```
 
-### Menjalankan
-
+### Run
 ```bash
 ./flappybird.exe
 ```
 
 ### Build via VS Code
-
-1. Buka folder project di VS Code
-2. Pastikan ekstensi **C/C++** dari Microsoft terpasang
-3. Tekan `Ctrl+Shift+B` untuk menjalankan build task dari `.vscode/tasks.json`
-4. Jalankan file `.exe` yang dihasilkan
-
----
-
-## Tentang Project
-
-Project ini dibuat untuk memenuhi tugas mata kuliah **Komputer Grafik**, dengan fokus pada penerapan konsep:
-
-- Transformasi 2D (translasi & rotasi objek menggunakan `glTranslatef`, `glRotatef`)
-- Primitif grafik (`GL_TRIANGLE_FAN`, `GL_POLYGON`, `GL_TRIANGLES`)
-- Animasi berbasis waktu (`glutTimerFunc`) dan double buffering
-- Deteksi collision sederhana berbasis bounding area
-- Rendering teks pada layar (`glutBitmapCharacter`)
+1. Open the project folder in VS Code
+2. Make sure the Microsoft **C/C++** extension is installed
+3. Press `Ctrl+Shift+B` to run the build task from `.vscode/tasks.json`
+4. Run the generated `.exe` file
 
 ---
 
-## Roadmap / Pengembangan Selanjutnya
-
-- [ ] Mengaktifkan kembali sistem collision detection
-- [ ] Menambahkan efek particle saat game over
-- [ ] Leaderboard/high score tersimpan (file-based)
-- [ ] Cross-platform build (Linux/macOS) dengan library audio alternatif
+## About the Project
+This project was built to fulfill an assignment for the **Computer Graphics** course, focusing on applying concepts such as:
+- 2D transformations (object translation & rotation using `glTranslatef`, `glRotatef`)
+- Graphics primitives (`GL_TRIANGLE_FAN`, `GL_POLYGON`, `GL_TRIANGLES`)
+- Time-based animation (`glutTimerFunc`) and double buffering
+- Simple bounding-area-based collision detection
+- On-screen text rendering (`glutBitmapCharacter`)
 
 ---
 
-## Lisensi
+## Roadmap / Future Development
+- [ ] Re-enable the collision detection system
+- [ ] Add particle effects on game over
+- [ ] Persistent leaderboard/high score (file-based)
+- [ ] Cross-platform build (Linux/macOS) with an alternative audio library
 
-Project ini dilisensikan di bawah [MIT License](LICENSE) — bebas digunakan, dimodifikasi, dan didistribusikan dengan mencantumkan atribusi.
+---
+
+## License
+This project is licensed under the [MIT License](LICENSE) — free to use, modify, and distribute with attribution.
 
 ---
 
 <div align="center">
 
-Dibuat dengan ❤️ oleh **[Hilmy Dzakwan](https://github.com/hilmydzakwan)**
+Made with ❤️ by **[Hilmy Dzakwan](https://github.com/hilmydzakwan)**
 
 </div>
