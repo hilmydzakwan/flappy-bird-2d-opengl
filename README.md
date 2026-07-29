@@ -132,15 +132,6 @@ Project ini dibuat untuk memenuhi tugas mata kuliah **Komputer Grafik**, dengan 
 
 ---
 
-## 🖼️ Menambahkan Screenshot & GIF
-
-1. Buat folder `assets/screenshots/` di root repo
-2. Rekam gameplay (misalnya dengan **ScreenToGif**, **OBS Studio**, atau **ShareX**)
-3. Simpan sebagai `demo.gif`, `gameplay.png`, `start.png`, `gameover.png`
-4. Commit & push — README di atas akan otomatis menampilkannya di GitHub
-
----
-
 ## 📄 Lisensi
 
 Project ini dilisensikan di bawah [MIT License](LICENSE) — bebas digunakan, dimodifikasi, dan didistribusikan dengan mencantumkan atribusi.
