@@ -19,7 +19,7 @@ Dibuat sebagai project mata kuliah **Komputer Grafik**.
 
 <div align="center">
 
-![Gameplay Demo](assets/screenshots/demo.gif)
+https://github.com/user-attachments/assets/58e22169-5096-4c61-bbb6-e7c93da661bb
 
 | Start Screen | Gameplay | Game Over |
 |:---:|:---:|:---:|
@@ -41,7 +41,7 @@ Dibuat sebagai project mata kuliah **Komputer Grafik**.
 
 ---
 
-## 🕹️ Kontrol
+## Kontrol
 
 | Tombol | Aksi |
 |:---:|---|
@@ -50,7 +50,7 @@ Dibuat sebagai project mata kuliah **Komputer Grafik**.
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 - **Bahasa:** C++
 - **Grafik:** OpenGL (Fixed-Function Pipeline / Immediate Mode)
