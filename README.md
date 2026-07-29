@@ -15,7 +15,7 @@ Dibuat sebagai project mata kuliah **Komputer Grafik**.
 
 ---
 
-## 📸 Preview
+## Preview
 
 <div align="center">
 
@@ -28,16 +28,16 @@ Dibuat sebagai project mata kuliah **Komputer Grafik**.
 </div>
 
 
-## ✨ Fitur
+## Fitur
 
-- 🎮 Physics sederhana: **gravity** & **jump** pada burung
-- 🌀 Rotasi burung dinamis mengikuti arah kecepatan (efek "diving" & "flying")
-- 🟩 Pipa dengan celah (gap) acak yang **mengecil seiring skor bertambah** (tingkat kesulitan naik)
-- ⚡ Kecepatan pipa bertambah secara progresif → game makin menantang
-- 🎵 Background music & sound effect saat mencetak skor (via Windows Multimedia API)
-- ☁️ Elemen visual dekoratif (awan) yang digambar prosedural dengan `GL_TRIANGLE_FAN`
-- 🏆 Sistem skor & high score real-time
-- 🔁 Restart cepat dengan satu tombol
+- Physics sederhana: **gravity** & **jump** pada burung
+- Rotasi burung dinamis mengikuti arah kecepatan (efek "diving" & "flying")
+- Pipa dengan celah (gap) acak yang **mengecil seiring skor bertambah** (tingkat kesulitan naik)
+- Kecepatan pipa bertambah secara progresif → game makin menantang
+- Background music & sound effect saat mencetak skor (via Windows Multimedia API)
+- Elemen visual dekoratif (awan) yang digambar prosedural dengan `GL_TRIANGLE_FAN`
+- Sistem skor & high score real-time
+- Restart cepat dengan satu tombol
 
 ---
 
@@ -60,18 +60,18 @@ Dibuat sebagai project mata kuliah **Komputer Grafik**.
 
 ---
 
-## 📁 Struktur Project
+## Struktur Project
 
 ```
 flappy-bird-2d-opengl/
 ├── .vscode/
 │   └── tasks.json          # Konfigurasi build task VS Code
 ├── assets/
-│   ├── musik.wav            # Background music
-│   ├── sound.wav             # Sound effect skor
-│   └── screenshots/          # Screenshot & GIF untuk README
+│   ├── musik.wav           # Background music
+│   ├── sound.wav           # Sound effect skor
+│   └── screenshots/        # Screenshot & GIF untuk README
 ├── src/
-│   └── main.cpp              # Source code utama game
+│   └── main.cpp            # Source code utama game
 ├── .gitignore
 ├── LICENSE
 └── README.md
@@ -79,7 +79,7 @@ flappy-bird-2d-opengl/
 
 ---
 
-## ⚙️ Instalasi & Menjalankan
+## Instalasi & Menjalankan
 
 ### Prasyarat
 
@@ -100,8 +100,6 @@ g++ src/main.cpp -o flappybird.exe -lfreeglut -lopengl32 -lglu32 -lwinmm
 ./flappybird.exe
 ```
 
-> ⚠️ Pastikan file `musik.wav` dan `sound.wav` berada satu folder dengan file `.exe`, atau sesuaikan path pada `main.cpp` (`playBackgroundMusic()` dan `PlaySound()`).
-
 ### Build via VS Code
 
 1. Buka folder project di VS Code
@@ -111,7 +109,7 @@ g++ src/main.cpp -o flappybird.exe -lfreeglut -lopengl32 -lglu32 -lwinmm
 
 ---
 
-## 🎓 Tentang Project
+## Tentang Project
 
 Project ini dibuat untuk memenuhi tugas mata kuliah **Komputer Grafik**, dengan fokus pada penerapan konsep:
 
@@ -123,7 +121,7 @@ Project ini dibuat untuk memenuhi tugas mata kuliah **Komputer Grafik**, dengan 
 
 ---
 
-## 🗺️ Roadmap / Pengembangan Selanjutnya
+## Roadmap / Pengembangan Selanjutnya
 
 - [ ] Mengaktifkan kembali sistem collision detection
 - [ ] Menambahkan efek particle saat game over
@@ -132,7 +130,7 @@ Project ini dibuat untuk memenuhi tugas mata kuliah **Komputer Grafik**, dengan 
 
 ---
 
-## 📄 Lisensi
+## Lisensi
 
 Project ini dilisensikan di bawah [MIT License](LICENSE) — bebas digunakan, dimodifikasi, dan didistribusikan dengan mencantumkan atribusi.
 
