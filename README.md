@@ -125,6 +125,8 @@ This project is licensed under the [MIT License](LICENSE) — free to use, modif
 
 <div align="center">
 
-Made with ❤️ by **[Hilmy Dzakwan](https://github.com/hilmydzakwan)**
+Developed by Muhammad Hilmy Al-dzakwan
+
+GitHub: https://github.com/hilmydzakwan
 
 </div>
